@@ -1,7 +1,7 @@
 package tag
 
 import (
-	"github.com/quickfixgo/quickfix"
+	"github.com/alpha-trade-au/quickfix"
 )
 
 const (
